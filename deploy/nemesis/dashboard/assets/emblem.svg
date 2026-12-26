@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="Nemesis logo"><title>Nemesis</title><g fill="none" stroke="#D4B77F" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><path d="M61 76 128 18 195 76M42 108 22 136 128 238 234 136 214 108"/>
+        <circle cx="128" cy="65" r="10"/><path d="M128 75V194M99 205H157M108 204Q128 184 148 204"/>
+        <path d="M116 159V112Q116 91 94 91H49Q58 107 76 107H93M67 108Q76 123 95 123H101M85 123Q97 140 116 128L128 119"/>
+        <path d="M140 159V112Q140 91 162 91H207Q198 107 180 107H163M189 108Q180 123 161 123H155M171 123Q159 140 140 128L128 119"/>
+        <path d="M49 143H99Q74 174 49 143ZM157 143H207Q182 174 157 143Z"/></g></svg>

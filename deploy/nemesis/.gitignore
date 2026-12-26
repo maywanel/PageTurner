@@ -1,0 +1,6 @@
+/nemesis
+/nemesis-san
+/tests/unit
+/tests/unit-san
+__pycache__/
+/tests/benchmark-proxy

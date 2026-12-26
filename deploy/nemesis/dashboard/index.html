@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark"><title>Gateway overview · Nemesis</title>
+<link rel="icon" href="assets/emblem.svg"><link rel="stylesheet" href="assets/button.css"><link rel="stylesheet" href="assets/select.css"><link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to monitoring</a>
+<aside class="rail">
+  <a class="brand" href="#overview"><img src="assets/emblem.svg" alt=""><span>NEMESIS</span></a>
+  <nav aria-label="Workspace"><p class="group">Monitoring</p>
+    <a href="#overview" data-icon="overview">Overview</a><a href="#backends" data-icon="servers">Backend pool</a><a href="#activity" data-icon="pulse">Activity log</a>
+    <p class="group">Configuration</p><a href="#policy" data-icon="sliders">Routing policy</a>
+  </nav>
+  <div class="railfoot"><span class="terminal" data-icon="terminal"></span><div>Local workspace<small>IPv4 / HTTP gateway</small></div></div>
+</aside>
+<div class="workspace">
+<header class="bar"><span class="crumb"><span data-icon="layers"></span> Workspace <i>/</i> <b id="crumb">Overview</b></span><label class="source"><span data-icon="database"></span><select class="select" id="source" aria-label="Telemetry source"><option value="live">Live gateway</option><option value="record">Recorded session</option></select></label></header>
+<main id="main" tabindex="-1">
+  <div class="heading"><div><h1 id="title">Gateway overview</h1><p id="subtitle">Traffic, routing decisions and upstream health.</p></div>
+  <div class="timestamp"><span data-icon="clock"></span><span id="sample-time">Loading session</span></div></div>
+  <div id="notice" role="status"></div><div id="content" aria-busy="true">Loading telemetry…</div>
+</main></div>
+<dialog id="detail"><div id="detail-body"></div><form method="dialog"><button class="btn">Close details</button></form></dialog>
+</body></html>
